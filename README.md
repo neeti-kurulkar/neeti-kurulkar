@@ -32,7 +32,7 @@ I'm doing an **MSc in Artificial Intelligence at Plaksha University**. Most of m
       <br /><br />
       <b>82%</b> fine-tuned accuracy · predicts the stock? <b>no</b>, and it says so
       <br /><br />
-      <a href="https://youtu.be/2MEHOc2EDn0">Walkthrough</a> · <a href="https://github.com/neeti-kurulkar/plaksha-python-mini-capstone">Code</a>
+      <a href="https://github.com/neeti-kurulkar/plaksha-python-mini-capstone">Code</a>
     </td>
   </tr>
   <tr>
